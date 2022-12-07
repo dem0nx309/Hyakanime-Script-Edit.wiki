@@ -1,1 +1,3 @@
-Et eodem impetu Domitianum praecipitem per scalas itidem funibus constrinxerunt, eosque coniunctos per ampla spatia civitatis acri raptavere discursu. iamque artuum et membrorum divulsa conpage superscandentes corpora mortuorum ad ultimam truncata deformitatem velut exsaturati mox abiecerunt in flumen.
+Une question concernant les scripts ? Discord : @Julien#0002
+
+Une question concernant l'édition ? Discord : @JΛΣGΣЯ#9288
